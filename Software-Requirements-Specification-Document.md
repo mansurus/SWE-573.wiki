@@ -8,6 +8,21 @@ The expected users of this web application might be the instructor of the SWE-57
 
 ## 2.Requirements
 ### 2.1 Interface Requirements
+Users will be able to list comments depending on the search criteria they will choose. In the right side of the main page, users will also be able to see graphical data about Covid-19 cases coming from another API. Under this panel, users will be able to search keyword from WikiData, and see the results. 
+
 ![](https://i.hizliresim.com/cuVdff.png)
+
+New users will be able to create new accounts. 
+
+![](https://i.hizliresim.com/IUJ982.png)
+
+User sign-in page is as following:
+
+![](https://i.hizliresim.com/ozloiU.png)
 ### 2.2 Functional Requirements
+* Users will be able to create new accounts.
+* Users will be able to search specific data on Reddit about Covid-19.
+* Users will be able to choose specific criteria on how to list the data. 
+* Users will be able to determine the number of search results.
+
 ### 2.1 Non-functional Requirements
