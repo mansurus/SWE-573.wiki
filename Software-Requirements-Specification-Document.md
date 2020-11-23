@@ -24,5 +24,8 @@ User sign-in page is as following:
 * Users will be able to search specific data on Reddit about Covid-19.
 * Users will be able to choose specific criteria on how to list the data. 
 * Users will be able to determine the number of search results.
-
+* Users will be able to change the graphic type that they want the data to be shown as.
+* Users will be able to download the image file of the data graphical data.
+* Users will be able to search any keyword on WikiData.
+* Users will be able to redirect to Wiki page of the related keyword search.
 ### 2.1 Non-functional Requirements
