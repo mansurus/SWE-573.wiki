@@ -14,4 +14,4 @@ Effort Tracking By Week
 | 5| Project Planning|    Prepare Gantt Chart |1h|
 
 
-![](https://i.hizliresim.com/xu4dzq.png)
+![](https://i.hizliresim.com/8Uyx0b.png)
