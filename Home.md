@@ -12,3 +12,6 @@ Effort Tracking By Week
 | 4| Finalize Requirements Specification Document|    Finalized SRS |3h|
 | 5| Use Case, Class, Sequence Diagrams|    Prepare Use Case Diagrams, Class Diagrams and Sequence Diagrams of the Project |3h|
 | 5| Project Planning|    Prepare Gantt Chart |1h|
+
+
+![](https://i.hizliresim.com/xu4dzq.png)
