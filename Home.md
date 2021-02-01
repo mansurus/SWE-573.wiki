@@ -21,5 +21,3 @@ Effort Tracking By Week
 | 12| Deployment|    PostgreSQL to AWS, Heroku-CLI deployment |8h|
 | 13| Tests|    Tests and Preparing Project Final Report |8h|
 
-
-![](https://i.hizliresim.com/8Uyx0b.png)
